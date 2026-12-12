@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Музей природы&nbsp;— «ТурПриз»</title>
+  <meta name="description" content="История Беловежской пущи — объекта Всемирного наследия ЮНЕСКО, экспозиции флоры и фауны реликтового леса, вековые дубы и царь-сосны.">
+  <meta name="theme-color" content="#071324">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="./index.html" aria-label="«ТурПриз» — на&nbsp;главную">ТурПриз</a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="./index.html">Главная</a>
+        <a href="./estate.html">Поместье</a>
+        <a href="./fairytale.html">Сказочные локации</a>
+        <a href="./animals.html">Вольеры</a>
+        <a href="./museum.html">Музей природы</a>
+        <a href="./route.html">Программа дня</a>
+        <a href="./info.html">Памятка</a>
+      </nav>
+      <a class="header-phone" href="tel:+375297676176" aria-label="Позвонить: +375 (29) 767-61-76">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span>+375&nbsp;(29)&nbsp;767-61-76</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Блок 1. Обложка -->
+    <section class="page-hero" style="background-image: url('./images/bison.png');" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="./index.html">Главная</a> / Музей природы</p>
+        <h1 id="page-title">Музей природы</h1>
+        <p>Четвёртая глава: рассказ о&nbsp;реликтовом лесе, который помнит времена, когда по&nbsp;Европе шли сплошные чащи</p>
+      </div>
+    </section>
+
+    <!-- Блок 2. История пущи -->
+    <section class="section" aria-labelledby="history-title">
+      <div class="wrap split">
+        <div class="split-text reveal">
+          <h2 id="history-title">Заповедная пуща с&nbsp;тысячелетней историей</h2>
+          <p>Беловежская пуща&nbsp;— один из&nbsp;последних крупных фрагментов равнинных первобытных лесов Европы. Веками её охраняли как&nbsp;королевские охотничьи угодья, и&nbsp;именно эта охрана позволила лесу сохраниться почти нетронутым.</p>
+          <p>Сегодня пуща&nbsp;— объект Всемирного наследия ЮНЕСКО и&nbsp;трансграничная территория: часть леса находится в&nbsp;Беларуси, часть&nbsp;— в&nbsp;Польше. Музей рассказывает, как&nbsp;менялась пуща, кто её охранял и&nbsp;почему здесь удалось спасти зубра.</p>
+        </div>
+        <figure class="split-media reveal">
+          <img src="./images/forest-road.png" alt="Вечерняя дорога среди заснеженных вековых деревьев с фонарями" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Блок 3. Экспозиции -->
+    <section class="section section--alt" aria-labelledby="expo-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2 id="expo-title">Экспозиции флоры и&nbsp;фауны реликтового леса</h2>
+          <p>Современные залы устроены так, чтобы можно было не&nbsp;только читать таблички, но&nbsp;и&nbsp;замечать связи: кто с&nbsp;кем живёт, кого кормит и&nbsp;от&nbsp;кого прячется.</p>
+        </div>
+        <div class="tiles">
+          <article class="tile glass reveal">
+            <h3>Лес по&nbsp;этажам</h3>
+            <p>От&nbsp;мхов и&nbsp;грибов под&nbsp;землёй до&nbsp;крон вековых деревьев: гид показывает, как&nbsp;устроен лес вертикально и&nbsp;кто занимает каждый ярус.</p>
+          </article>
+          <article class="tile glass reveal">
+            <h3>Звери и&nbsp;птицы пущи</h3>
+            <p>Чучела и&nbsp;диорамы знакомят с&nbsp;обитателями, которых в&nbsp;природе увидеть трудно: от&nbsp;зубра и&nbsp;рыси до&nbsp;лесных птиц.</p>
+          </article>
+          <article class="tile glass reveal">
+            <h3>Мёртвое дерево&nbsp;— это жизнь</h3>
+            <p>В&nbsp;пуще упавшие стволы не&nbsp;убирают: на&nbsp;них растут грибы, живут жуки и&nbsp;птицы. Один из&nbsp;главных уроков экспозиции.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 4. Дубы и сосны -->
+    <section class="section" aria-labelledby="giants-title">
+      <div class="wrap split split--rev">
+        <div class="split-text reveal">
+          <h2 id="giants-title">Дубы-великаны и&nbsp;царь-сосны</h2>
+          <p>Самые старые деревья пущи&nbsp;— настоящие свидетели истории. Многие дубы помнят не&nbsp;одно поколение людей, а&nbsp;ствол не&nbsp;обхватить и&nbsp;несколькими взрослыми, взявшимися за&nbsp;руки.</p>
+          <p>Рядом стоят царь-сосны&nbsp;— прямые, высокие, с&nbsp;медной корой. Зимой в&nbsp;их ветвях оседает иней, и&nbsp;лес превращается в&nbsp;хрустальный зал. По&nbsp;дороге гид покажет самые необычные деревья и&nbsp;расскажет, как&nbsp;им дают имена.</p>
+        </div>
+        <figure class="split-media reveal">
+          <img src="./images/deer.png" alt="Благородный олень на заснеженной поляне на закате" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Блок 5. Факты -->
+    <section class="section section--alt" aria-labelledby="facts-title">
+      <div class="wrap">
+        <div class="section-head section-head--center reveal">
+          <h2 id="facts-title">Интересные факты в&nbsp;цифрах</h2>
+        </div>
+        <div class="facts">
+          <div class="fact glass reveal"><b>1979</b><span>год, когда пуща впервые попала в&nbsp;список Всемирного наследия ЮНЕСКО</span></div>
+          <div class="fact glass reveal"><b>1992</b><span>год, когда в&nbsp;список вошла и&nbsp;белорусская часть леса</span></div>
+          <div class="fact glass reveal"><b>2&nbsp;страны</b><span>делят пущу&nbsp;— Беларусь и&nbsp;Польша</span></div>
+          <div class="fact glass reveal"><b>1&nbsp;символ</b><span>леса&nbsp;— беловежский зубр, спасённый от&nbsp;исчезновения</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 6. Цитата -->
+    <section class="section" aria-label="Цитата">
+      <div class="wrap">
+        <div class="quote reveal">
+          <blockquote>«Лес, в&nbsp;котором ничего не&nbsp;убирают,&nbsp;— самый богатый на&nbsp;жизнь»</blockquote>
+          <cite>Главный вывод музейной экспозиции</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- Навигация -->
+    <section class="section section--alt">
+      <div class="wrap pager reveal">
+        <a class="btn btn--ghost" href="./index.html#catalog">← Вернуться в&nbsp;каталог</a>
+        <a class="btn btn--gold" href="./route.html">Следующая локация →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="./index.html">ТурПриз</a>
+          <p>Новогодний тур в&nbsp;Резиденцию Деда&nbsp;Мороза в&nbsp;Беловежской пуще. Один день, один билет&nbsp;— 230&nbsp;BYN, всё включено.</p>
+        </div>
+        <div>
+          <p class="footer-title">Страницы</p>
+          <nav class="footer-links" aria-label="Навигация в подвале">
+            <a href="./index.html">Главная</a>
+            <a href="./estate.html">Поместье Деда&nbsp;Мороза</a>
+            <a href="./fairytale.html">Сказочные локации</a>
+            <a href="./animals.html">Вольеры с&nbsp;животными</a>
+            <a href="./museum.html">Музей природы</a>
+            <a href="./route.html">Программа дня</a>
+            <a href="./info.html">Памятка и&nbsp;контакты</a>
+          </nav>
+        </div>
+        <div>
+          <p class="footer-title">Бронирование</p>
+          <a class="footer-phone" href="tel:+375297676176">+375&nbsp;(29)&nbsp;767-61-76</a>
+          <p>Даты выезда и&nbsp;свободные места&nbsp;— по&nbsp;телефону агентства.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© «ТурПриз». Учебно-презентационный проект.</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>

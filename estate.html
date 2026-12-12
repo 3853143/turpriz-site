@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Поместье Деда Мороза&nbsp;— «ТурПриз»</title>
+  <meta name="description" content="Резной терем, тронный зал, личная встреча с Дедом Морозом и Снегурочкой и Скарбница с детскими письмами — главная глава новогоднего тура в Беловежскую пущу.">
+  <meta name="theme-color" content="#071324">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="./index.html" aria-label="«ТурПриз» — на&nbsp;главную">ТурПриз</a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="./index.html">Главная</a>
+        <a href="./estate.html">Поместье</a>
+        <a href="./fairytale.html">Сказочные локации</a>
+        <a href="./animals.html">Вольеры</a>
+        <a href="./museum.html">Музей природы</a>
+        <a href="./route.html">Программа дня</a>
+        <a href="./info.html">Памятка</a>
+      </nav>
+      <a class="header-phone" href="tel:+375297676176" aria-label="Позвонить: +375 (29) 767-61-76">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span>+375&nbsp;(29)&nbsp;767-61-76</span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Блок 1. Обложка -->
+    <section class="page-hero" style="background-image: url('./images/hero-terem.png');" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="crumbs"><a href="./index.html">Главная</a> / Поместье Деда&nbsp;Мороза</p>
+        <h1 id="page-title">Поместье Деда&nbsp;Мороза</h1>
+        <p>Первая глава путешествия: резной терем, тронный зал и&nbsp;сокровищница, где хранятся тысячи детских писем</p>
+      </div>
+    </section>
+
+    <!-- Блок 2. История и архитектура -->
+    <section class="section" aria-labelledby="terem-title">
+      <div class="wrap split">
+        <div class="split-text reveal">
+          <h2 id="terem-title">Терем, в&nbsp;котором живёт зима</h2>
+          <p>Главный дом поместья построен из&nbsp;дерева в&nbsp;духе северного народного зодчества: высокий двускатный фронтон, балкон-галерея, витые столбы у&nbsp;входа и&nbsp;резьба, которая не&nbsp;повторяется ни&nbsp;на&nbsp;одном наличнике.</p>
+          <p>Зимой терем оживает: крыльцо обвивают золотые гирлянды, в&nbsp;окнах загорается тёплый свет, а&nbsp;снег ложится на&nbsp;кровлю так плотно, что дом кажется пряничным. Он похож на&nbsp;старинную резную шкатулку, а&nbsp;вечером&nbsp;— на&nbsp;маяк среди тёмных елей.</p>
+          <p>Рассматривайте детали: у&nbsp;каждого узора на&nbsp;фасаде своя роль&nbsp;— оберег, пожелание или просто мастерская шутка резчика.</p>
+        </div>
+        <figure class="split-media reveal">
+          <img src="./images/terem-day.png" alt="Резной деревянный терем Деда Мороза в вечерних огнях гирлянд" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Блок 3. Факты -->
+    <section class="section section--alt" aria-labelledby="facts-title">
+      <div class="wrap">
+        <div class="section-head section-head--center reveal">
+          <h2 id="facts-title">Поместье в&nbsp;цифрах</h2>
+        </div>
+        <div class="facts">
+          <div class="fact glass reveal"><b>1&nbsp;день</b><span>чтобы пройти путь от&nbsp;вокзала до&nbsp;терема и&nbsp;вернуться</span></div>
+          <div class="fact glass reveal"><b>2&nbsp;хозяина</b><span>встречают гостей: Дед&nbsp;Мороз и&nbsp;Снегурочка</span></div>
+          <div class="fact glass reveal"><b>1&nbsp;Скарбница</b><span>хранит письма и&nbsp;поделки со&nbsp;всего света</span></div>
+          <div class="fact glass reveal"><b>230&nbsp;BYN</b><span>полная стоимость тура, всё включено</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 4. Тронный зал и встреча -->
+    <section class="section" aria-labelledby="throne-title">
+      <div class="wrap split split--rev">
+        <div class="split-text reveal">
+          <h2 id="throne-title">Тронный зал и&nbsp;личная встреча</h2>
+          <p>Внутри терема гостей ждёт тронный зал&nbsp;— главное место поместья. Здесь Дед&nbsp;Мороз принимает гостей не&nbsp;как&nbsp;аниматор на&nbsp;утреннике, а&nbsp;как&nbsp;хозяин дома: с&nbsp;посохом, в&nbsp;расшитой шубе и&nbsp;с&nbsp;неторопливым разговором.</p>
+          <p>Рядом&nbsp;— Снегурочка в&nbsp;голубой шубке, с&nbsp;длинной косой и&nbsp;загадками для&nbsp;самых смелых. Можно задать вопрос, рассказать стихотворение, загадать желание и&nbsp;сделать общую фотографию.</p>
+          <ul class="checklist">
+            <li>Приветствие хозяев поместья в&nbsp;тронном зале</li>
+            <li>Разговор с&nbsp;Дедом&nbsp;Морозом и&nbsp;Снегурочкой</li>
+            <li>Время на&nbsp;семейные и&nbsp;детские фотографии</li>
+          </ul>
+        </div>
+        <figure class="split-media reveal">
+          <img src="./images/ded-moroz.png" alt="Дед Мороз в красной шубе и Снегурочка у резного входа в терем" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Блок 5. Цитата -->
+    <section class="section section--alt" aria-label="Цитата">
+      <div class="wrap">
+        <div class="quote reveal">
+          <blockquote>«Чудо не&nbsp;случается само&nbsp;— его нужно пригласить в&nbsp;гости»</blockquote>
+          <cite>Девиз хозяев Резиденции</cite>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 6. Скарбница -->
+    <section class="section" aria-labelledby="skarb-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2 id="skarb-title">Скарбница: сокровища, которые писали дети</h2>
+          <p>Слово «скарбница» по-белорусски&nbsp;— кладовая. Только золота здесь нет: главная ценность поместья&nbsp;— бумага, клей и&nbsp;детские фломастеры.</p>
+        </div>
+        <div class="tiles">
+          <article class="tile glass reveal">
+            <h3>Письма Деду&nbsp;Морозу</h3>
+            <p>Конверты с&nbsp;рисунками, неровными буквами и&nbsp;главными просьбами года. Письма хранятся здесь, а&nbsp;не&nbsp;теряются на&nbsp;почте.</p>
+          </article>
+          <article class="tile glass reveal">
+            <h3>Поделки и&nbsp;открытки</h3>
+            <p>Снежинки из&nbsp;бумаги, ёлочные игрушки, аппликации из&nbsp;шерсти&nbsp;— всё, что дети мастерили своими руками.</p>
+          </article>
+          <article class="tile glass reveal">
+            <h3>Истории и&nbsp;подарки</h3>
+            <p>Каждая вещь на&nbsp;полках пришла с&nbsp;историей: от&nbsp;кого, зачем и&nbsp;что хотел сказать автор. Гид расскажет самые трогательные.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 7. Фотогалерея -->
+    <section class="section section--alt" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2 id="gallery-title">Фотогалерея поместья</h2>
+        </div>
+        <div class="gallery">
+          <figure class="reveal"><img src="./images/hero-terem.png" alt="Терем вечером в огнях золотых гирлянд" loading="lazy"><figcaption>Терем в&nbsp;вечерних огнях</figcaption></figure>
+          <figure class="reveal"><img src="./images/terem-day.png" alt="Резное крыльцо терема с фонарями и гирляндами" loading="lazy"><figcaption>Резное крыльцо и&nbsp;фонари</figcaption></figure>
+          <figure class="reveal"><img src="./images/ded-moroz.png" alt="Дед Мороз и Снегурочка у входа" loading="lazy"><figcaption>Хозяева поместья у&nbsp;входа</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Навигация -->
+    <section class="section">
+      <div class="wrap pager reveal">
+        <a class="btn btn--ghost" href="./index.html#catalog">← Вернуться в&nbsp;каталог</a>
+        <a class="btn btn--gold" href="./fairytale.html">Следующая локация →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="./index.html">ТурПриз</a>
+          <p>Новогодний тур в&nbsp;Резиденцию Деда&nbsp;Мороза в&nbsp;Беловежской пуще. Один день, один билет&nbsp;— 230&nbsp;BYN, всё включено.</p>
+        </div>
+        <div>
+          <p class="footer-title">Страницы</p>
+          <nav class="footer-links" aria-label="Навигация в подвале">
+            <a href="./index.html">Главная</a>
+            <a href="./estate.html">Поместье Деда&nbsp;Мороза</a>
+            <a href="./fairytale.html">Сказочные локации</a>
+            <a href="./animals.html">Вольеры с&nbsp;животными</a>
+            <a href="./museum.html">Музей природы</a>
+            <a href="./route.html">Программа дня</a>
+            <a href="./info.html">Памятка и&nbsp;контакты</a>
+          </nav>
+        </div>
+        <div>
+          <p class="footer-title">Бронирование</p>
+          <a class="footer-phone" href="tel:+375297676176">+375&nbsp;(29)&nbsp;767-61-76</a>
+          <p>Даты выезда и&nbsp;свободные места&nbsp;— по&nbsp;телефону агентства.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© «ТурПриз». Учебно-презентационный проект.</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
